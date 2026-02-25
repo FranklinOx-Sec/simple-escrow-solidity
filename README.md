@@ -17,3 +17,7 @@ This project demonstrates understanding of:
 - ETH transfers
 - Access control
 - Solidity state management
+
+## Blog Post
+I wrote a detailed explanation of this contract here :
+https://oxdevlogs.hashnode.dev/building-a-simple-escrow-smart-contract-in-solidity
